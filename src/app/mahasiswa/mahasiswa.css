@@ -1,0 +1,6 @@
+/* ::ng-deep karena elemen tabel dibuat Tabulator, bukan template Angular */
+::ng-deep #tabulator-mahasiswa .tabulator-header,
+::ng-deep #tabulator-mahasiswa .tabulator-header .tabulator-col {
+  background: var(--bs-primary);
+  color: #fff;
+}
